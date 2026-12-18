@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy · Pristel</title>
+<meta name="description" content="How Pristel handles your information. No accounts, no ads, no analytics.">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="../favicon.png">
+<style>
+  :root { --ink: #eceef1; --dim: #9aa0a8; --line: rgba(255,255,255,.08); }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: #07080a; color: var(--ink);
+    font: 17px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .lines { position: fixed; inset: 0 0 auto 0; height: 360px; background: url(../lines.svg) center / cover no-repeat; opacity: .35;
+    -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent); pointer-events: none; }
+  header { position: relative; max-width: 680px; margin: 0 auto; padding: 28px 24px 0; }
+  header a { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; letter-spacing: -.01em; }
+  header img { width: 28px; height: 28px; border-radius: 7px; }
+  article { position: relative; max-width: 680px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-size: clamp(34px, 7vw, 48px); font-weight: 600; letter-spacing: -.03em; line-height: 1.1; }
+  .date { margin-top: 10px; color: var(--dim); font-size: 15px; }
+  .lead { margin-top: 28px; font-size: 19px; color: #dfe2e6; }
+  h2 { margin-top: 40px; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+    background: linear-gradient(100deg, #dfe8ff, #f6e6ff 50%, #ffeede); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { margin-top: 10px; color: #c9cdd3; }
+  a { color: #dfe8ff; }
+  footer { max-width: 680px; margin: 0 auto; display: flex; gap: 22px; padding: 28px 24px calc(28px + env(safe-area-inset-bottom)); font-size: 14px; color: var(--dim); border-top: 1px solid var(--line); }
+  footer a { color: var(--dim); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="lines" aria-hidden="true"></div>
+<header><a href="../"><img src="../icon.png" alt="">Pristel</a></header>
+<article>
+  <h1>Privacy policy</h1>
+  <p class="date">Effective December 17, 2026</p>
+  <p class="lead">Pristel is a home screen and live wallpaper for Android. It has no accounts, no ads and no analytics, and the developer receives no data from it.</p>
+
+  <h2>Location</h2>
+  <p>With your permission, Pristel uses your location to draw the land around you and to time sunrise and sunset. Your location stays on your phone. To draw the map, the app downloads map tiles that each cover many miles, from public servers (Amazon Web Services elevation tiles and OpenFreeMap). Those servers can see which area was requested, as with any map. When you explore, place names come from your phone’s own location service.</p>
+
+  <h2>Weather</h2>
+  <p>Forecasts are downloaded for the whole Earth from NOAA’s public Global Forecast System. No location is sent to get them.</p>
+
+  <h2>Notifications</h2>
+  <p>If you allow notification access, Pristel reads notifications to light up app icons and let you read and reply from the home screen. Nothing it reads leaves your phone.</p>
+
+  <h2>Contacts and calendar</h2>
+  <p>If you allow them, contacts let search call someone by name, and the calendar shows your next event. Both are read on your phone only.</p>
+
+  <h2>Double tap to sleep</h2>
+  <p>If you turn this on, Pristel uses Android’s accessibility service only to turn the screen off when you tap twice on an empty part of the home screen. It does not read the screen or what you type.</p>
+
+  <h2>Diagnostics</h2>
+  <p>Pristel can keep a performance record on your phone: frame times, heat and battery use, with no apps, names, places or messages. It leaves the phone only if you send it yourself.</p>
+
+  <h2>Backups</h2>
+  <p>If your phone backs up to Google, your Pristel settings can go with it, never your location.</p>
+
+  <h2>Children</h2>
+  <p>Pristel is not directed at children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:pristel.app@gmail.com">pristel.app@gmail.com</a></p>
+</article>
+<footer>
+  <span>© 2026 Pristel</span>
+  <a href="../">Home</a>
+</footer>
+</body>
+</html>

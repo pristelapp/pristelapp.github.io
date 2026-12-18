@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pristel</title>
+<meta name="description" content="Pristel is a home screen and live wallpaper for Android, made of glass and light.">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --ink: #f2f3f5; --dim: #9aa0a8; --line: rgba(255,255,255,.08); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body {
+    background: #07080a; color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased; display: flex; flex-direction: column; min-height: 100%;
+  }
+  .lines { position: fixed; inset: 0; background: url(lines.svg) center / cover no-repeat; opacity: .55;
+    -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 10%, transparent 75%); mask-image: radial-gradient(ellipse at 50% 45%, #000 10%, transparent 75%); }
+  main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 64px 24px; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 20px 60px rgba(160,190,255,.18), 0 0 0 1px rgba(255,255,255,.06); }
+  h1 { margin-top: 28px; font-size: clamp(44px, 9vw, 72px); font-weight: 600; letter-spacing: -.035em; line-height: 1.02;
+    background: linear-gradient(100deg, #ffffff 0%, #dfe8ff 35%, #f6e6ff 60%, #ffeede 85%, #ffffff 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tag { margin-top: 14px; font-size: clamp(18px, 3.6vw, 22px); color: #c8ccd2; letter-spacing: -.01em; }
+  .soon { margin-top: 36px; display: inline-block; padding: 11px 22px; border-radius: 999px; font-size: 15px; color: var(--ink);
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  footer { position: relative; display: flex; gap: 22px; justify-content: center; padding: 28px 24px calc(28px + env(safe-area-inset-bottom)); font-size: 14px; color: var(--dim); border-top: 1px solid var(--line); }
+  footer a { color: var(--dim); text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="lines" aria-hidden="true"></div>
+<main>
+  <img class="icon" src="icon.png" alt="Pristel app icon" width="96" height="96">
+  <h1>Pristel</h1>
+  <p class="tag">A home screen made of glass and light.</p>
+  <span class="soon">Coming to Google Play</span>
+</main>
+<footer>
+  <span>© 2026 Pristel</span>
+  <a href="privacy/">Privacy</a>
+  <a href="mailto:pristel.app@gmail.com">Contact</a>
+</footer>
+</body>
+</html>
